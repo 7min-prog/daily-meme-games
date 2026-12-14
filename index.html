@@ -3,48 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>毎日バカゲー</title>
+<meta name="description" content="AI画像・動画で作る映画・YouTube系ショート、記事、ツールをまとめるサイト。">
+<link rel="icon" href="data:,">
+<title>auto-lab</title>
 <style>
   :root {
-    color-scheme: dark;
-    --bg: #111111;
-    --card: #1a1a1a;
-    --text: #f6f6f6;
-    --muted: #c8c8c8;
-    --yellow: #ffe600;
-    --red: #ff1e42;
+    color-scheme: light;
+    --bg: #f6f4ef;
+    --ink: #1c1a17;
+    --muted: #5c564e;
+    --line: #ddd6cb;
+    --card: #fffdf9;
+    --accent: #9a3412;
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; }
   body {
-    min-height: 100vh;
     background: var(--bg);
-    color: var(--text);
+    color: var(--ink);
     font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
-    line-height: 1.5;
+    line-height: 1.6;
   }
   main {
-    width: min(100%, 28rem);
+    width: min(100%, 40rem);
     margin: 0 auto;
-    padding: 1.75rem 1.25rem 3rem;
+    padding: 2.5rem 1.25rem 4rem;
   }
+  header { margin-bottom: 2rem; }
   h1 {
     margin: 0;
-    font-size: 1.7rem;
+    font-size: 2rem;
     letter-spacing: 0.04em;
-    line-height: 1.25;
+    font-weight: 700;
   }
   .lead {
-    margin: 0.6rem 0 1.6rem;
+    margin: 0.75rem 0 0;
     color: var(--muted);
-    font-size: 0.95rem;
+    font-size: 1rem;
+  }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    margin: 1.25rem 0 0;
+    font-size: 0.92rem;
+  }
+  nav a { color: var(--accent); }
+  section {
+    margin-top: 2.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--line);
   }
   h2 {
-    margin: 0 0 0.75rem;
-    font-size: 0.8rem;
+    margin: 0 0 0.85rem;
+    font-size: 1.15rem;
     font-weight: 700;
-    letter-spacing: 0.12em;
-    color: var(--yellow);
   }
   ul {
     list-style: none;
@@ -52,46 +65,77 @@
     padding: 0;
     display: flex;
     flex-direction: column;
-    gap: 0.9rem;
+    gap: 0.75rem;
   }
-  a {
-    display: flex;
-    flex-direction: column;
-    gap: 0.2rem;
-    padding: 0.95rem 0.9rem;
+  li {
     background: var(--card);
-    color: var(--text);
-    text-decoration: none;
-    border: 3px solid var(--yellow);
-    border-radius: 14px;
-    box-shadow: 4px 4px 0 var(--red);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 0.9rem 1rem;
   }
-  a:active {
-    transform: translate(2px, 2px);
-    box-shadow: 2px 2px 0 var(--red);
-  }
-  .when {
-    color: var(--yellow);
+  .title {
+    display: block;
     font-weight: 700;
+  }
+  .note {
+    display: block;
+    margin-top: 0.2rem;
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  footer {
+    margin-top: 2.5rem;
+    color: var(--muted);
     font-size: 0.85rem;
-    letter-spacing: 0.04em;
   }
-  .name {
-    font-weight: 800;
-    font-size: clamp(0.95rem, 4.6vw, 1.12rem);
-    line-height: 1.35;
-  }
+  footer a { color: var(--muted); }
 </style>
 </head>
 <body>
 <main>
-  <h1>毎日バカゲー</h1>
-  <p class="lead">1日1本、短く遊べるゲーム。</p>
-  <h2>ゲーム一覧</h2>
-  <ul>
-    <li><a href="./2026-12-13-kagamimochi-kantei/"><span class="when">2026-12-13｜</span><span class="name">国宝級 鏡餅鑑定</span></a></li>
-    <li><a href="./2026-12-12-sliding-taikin/"><span class="when">2026-12-12｜</span><span class="name">定時ピッタリ！スライディング退勤</span></a></li>
-  </ul>
+  <header>
+    <h1>auto-lab</h1>
+    <p class="lead">AI画像・動画で作る映画・YouTube系ショート、記事、ツールをまとめるサイト。</p>
+    <nav>
+      <a href="#shorts">ショート作品</a>
+      <a href="#articles">記事</a>
+      <a href="#tools">ツール</a>
+    </nav>
+  </header>
+
+  <section id="shorts">
+    <h2>ショート作品</h2>
+    <ul>
+      <li>
+        <span class="title">準備中</span>
+        <span class="note">AI画像・動画で作る映画・YouTube系ショートを、ここに追加します。</span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="articles">
+    <h2>記事</h2>
+    <ul>
+      <li>
+        <span class="title">準備中</span>
+        <span class="note">制作メモや読み物を、ここに追加します。</span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="tools">
+    <h2>ツール</h2>
+    <ul>
+      <li>
+        <span class="title">準備中</span>
+        <span class="note">制作に使う小さなツールを、ここに追加します。</span>
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    <a href="./archive/">過去の実験（アーカイブ）</a>
+  </footer>
 </main>
 </body>
 </html>

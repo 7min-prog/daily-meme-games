@@ -39,7 +39,7 @@
 
 ## #002 2026-12-13『国宝級 鏡餅鑑定』
 - 公開物: `2026-12-13-kagamimochi-kantei/index.html`（単一HTML・外部依存なし・Canvas+DOM+素JS+Web Audio合成）
-- 公開URL: 未発行（想定: https://7min-prog.github.io/daily-meme-games/2026-12-13-kagamimochi-kantei/ ／ PR→main マージでActions自動デプロイ）
+- 公開URL: 未発行（想定: https://7min-prog.github.io/auto-lab/archive/2026-12-13-kagamimochi-kantei/ ／ PR→main マージでActions自動デプロイ）
 - 企画: バズ偵察Bot 2026-12-13 朝ブリーフ（究極のたこさん＝日常小ネタ×大げさ鑑定×別物オチ / バッターに打たれないゲーム＝一文タイトル縦動画 / 12/13 正月事始め）
 
 ### 型の進化（#001 → #002）
